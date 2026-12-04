@@ -49,7 +49,7 @@
       <h3>Quick Snapshot</h3>
       <ul>
         <li>💼 <b>Role:</b> Full-Stack Software Developer</li>
-        <li>📍 <b>Location:</b> Coimbatore, India</li>
+        <li>📍 <b>Location:</b> Hosur, India</li>
         <li>🌐 <b>Live Apps:</b> <a href="https://jitsupport.jishnuinfotech.com">Jishnu Support</a> · <a href="https://bizearch.in">Bizearch.in</a></li>
         <li>📂 <b>Directory:</b> <a href="./PROJECTS.md">Browse all projects</a></li>
         <li>📫 <b>Contact:</b> <a href="mailto:dharshanrameshreddy@gmail.com">dharshanrameshreddy@gmail.com</a></li>
@@ -120,10 +120,6 @@
 ---
 
 ## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dharshanreddy003&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true" width="96%" alt="GitHub Activity Graph" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Dharshanreddy003&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
