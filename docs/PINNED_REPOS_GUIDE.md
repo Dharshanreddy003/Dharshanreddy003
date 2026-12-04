@@ -9,42 +9,29 @@ Use this checklist to align your GitHub profile settings with your upgraded `REA
 In **GitHub → Settings → Public profile**:
 - **Name:** `Dharshan Reddy`
 - **Bio** (copy-paste):
-  > `Software Developer | Full-Stack Web, Java & Python | Building scalable systems and AI-enabled cloud applications.`
+  > `Full-Stack Software Developer | TypeScript, React, Next.js, Node.js, Python & PostgreSQL | Building multi-tenant & AI-enabled cloud platforms.`
 - **URL:** `https://www.linkedin.com/in/dharshanrameshreddy` (or your deployed portfolio URL)
 
 ---
 
-## 2. Pin Your Top 6 Repositories
+## 2. Pin Your Top Repositories
 
-Click **Customize your pins** on your profile and select:
-1. `TruthLensAI`
-2. `Cloud-Inventory`
-3. `inventory-management` (has a live Vercel deployment!)
-4. `GearDrive-Automobile-Spare-Parts-Service-Website`
-5. `Elevate-Labs-Final-Project---Job-Portal-System`
-6. `VOIS_AICTE_Oct2025_MajorProject_DHARSHAN_R`
+Your top 3 flagship projects are hosted under `Jishnu-Support`:
+1. `Jishnu-Support/jishnu-infotech-support`
+2. `Jishnu-Support/neighborly-marketplace`
+3. `Jishnu-Support/astrojit`
+
+If you fork or transfer them to `Dharshanreddy003` (or pin organization repos you contributed to), pin those 3 first, followed by:
+4. `TruthLensAI`
+5. `Cloud-Inventory`
+6. `Elevate-Labs-Final-Project---Job-Portal-System`
 
 ---
 
 ## 3. Add Missing Repository Descriptions & Topics
 
-Several repositories currently have blank descriptions on GitHub. Adding a concise description makes pinned cards look much more professional:
-
-- **`Cloud-Inventory`**: `Cloud-based inventory management web application built with JavaScript.`
-- **`GearDrive-Automobile-Spare-Parts-Service-Website`**: `Responsive automobile spare parts and service booking web application.`
+Several personal repositories currently have blank descriptions on GitHub:
+- **`Cloud-Inventory`**: `Cloud-based inventory management web application built with React, Express, and MongoDB.`
+- **`GearDrive-Automobile-Spare-Parts-Service-Website`**: `Full-stack automobile spare parts and service platform built with React, Flask, and MySQL.`
 - **`Portfolio_Wesite`**: `Personal software developer portfolio website.`
 - **`Dharshanreddy003`**: `GitHub profile README and categorized engineering project directory.`
-
-Recommended GitHub **Topics** to add to those repos: `java`, `python`, `javascript`, `full-stack`, `cloud`, `ai`, `data-analysis`.
-
----
-
-## 4. Repository Structure
-
-```text
-Dharshanreddy003/
-├── .github/workflows/snake.yml   # Optional daily contribution animation workflow
-├── docs/PINNED_REPOS_GUIDE.md    # Profile settings & pinning checklist
-├── PROJECTS.md                   # Complete 22-repo engineering directory
-└── README.md                     # Professional developer profile README
-```

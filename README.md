@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Minimalist Professional Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=160&section=header&text=Dharshan%20Reddy&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=Software%20Developer%20%7C%20Full-Stack%20%E2%80%A2%20Java%20%E2%80%A2%20Python%20%E2%80%A2%20Cloud%20%26%20AI&descAlignY=66&descSize=16" width="100%" alt="Dharshan Reddy — Software Developer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=160&section=header&text=Dharshan%20Reddy&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=Software%20Developer%20%7C%20TypeScript%20%E2%80%A2%20React%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js%20%E2%80%A2%20PostgreSQL&descAlignY=66&descSize=16" width="100%" alt="Dharshan Reddy — Software Developer" />
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 ### Summary
 
-Software Developer focused on designing **scalable web applications**, **object-oriented backend systems**, and **AI-enabled cloud solutions**. Experienced across **Java**, **Python**, and **JavaScript**, with hands-on delivery in full-stack development, RESTful backends, automated CI workflows, and data-driven analytics.
+Full-Stack Software Developer experienced in shipping **production multi-tenant platforms**, **scalable web applications**, and **AI-enabled backend systems**. Built and deployed end-to-end systems using **TypeScript**, **React**, **Next.js**, **Node.js**, **Python**, **Java**, and **PostgreSQL** with containerized **Docker** and CI/CD workflows.
 
 ---
 
@@ -34,25 +34,25 @@ Software Developer focused on designing **scalable web applications**, **object-
 
 | Domain | Focus |
 | :--- | :--- |
-| **Backend & Systems** | Object-oriented architecture in Java, file/persistence workflows, REST APIs, and MongoDB |
-| **Full-Stack Web** | Responsive web interfaces, client-server integration, and cloud-hosted deployments |
-| **AI & Data Analytics** | NLP/ML-based fake news classification, exploratory data analysis, and strategic reporting |
-| **DevOps & Tooling** | Git version control, GitHub Actions, and Jenkins CI/CD pipelines |
+| **Full-Stack Platforms** | Multi-portal Next.js & React applications, TypeScript, REST APIs, and role-based access control |
+| **Backend & Databases** | Node.js/Express, Python/Flask, Java OOP systems, PostgreSQL, MongoDB, and SQLite |
+| **Real-Time & AI Systems** | WebRTC consultation rooms, SLA/TAT orchestration engines, and LLM credibility analysis |
+| **DevOps & Quality** | Docker containerization, automated testing, Git workflows, and Jenkins CI/CD pipelines |
 
 ---
 
-### Selected Engineering Projects
+### Flagship & Selected Projects
 
-| Project | Engineering Scope & Stack | Repository |
+| Project | Engineering Scope & Stack | Links |
 | :--- | :--- | :--- |
-| **TruthLensAI** | AI & Cloud mini project for automated fake news detection and credibility classification (`Python`, `AI`, `Cloud`) | [Source](https://github.com/Dharshanreddy003/TruthLensAI) |
-| **Cloud-Inventory** | Cloud-oriented inventory management web application with structured tracking (`JavaScript`, `Web`) | [Source](https://github.com/Dharshanreddy003/Cloud-Inventory) |
-| **Inventory Management** | Full-stack inventory platform with decoupled frontend and backend services (`HTML`, `JavaScript`) | [Frontend](https://github.com/Dharshanreddy003/inventory-management) · [Backend](https://github.com/Dharshanreddy003/inventory-management-backend) · [Live](https://inventory-management-omega-three.vercel.app) |
-| **GearDrive** | Automobile spare parts and service web platform with catalog and service workflows (`JavaScript`, `HTML5`, `CSS3`) | [Source](https://github.com/Dharshanreddy003/GearDrive-Automobile-Spare-Parts-Service-Website) |
-| **Job Portal System** | Java application enabling employers to publish roles and candidates to submit applications (`Java`, `OOP`) | [Source](https://github.com/Dharshanreddy003/Elevate-Labs-Final-Project---Job-Portal-System) |
-| **Content Trends Analysis** | Data analytics pipeline extracting content performance trends for strategic recommendations (`Python`, `Jupyter`) | [Source](https://github.com/Dharshanreddy003/VOIS_AICTE_Oct2025_MajorProject_DHARSHAN_R) |
+| **Jishnu Infotech Support Portal** | Multi-tenant enterprise service desk, SLA & Turnaround Time (TAT) engine, and consultant workload orchestrator (`React 18`, `TypeScript`, `Node.js`, `PostgreSQL 17`, `Docker`) | [Live](https://jitsupport.jishnuinfotech.com) · [Source](https://github.com/Jishnu-Support/jishnu-infotech-support) |
+| **Bizearch.in (Neighborly Marketplace)** | Hyperlocal direct-connect commerce & community network with 5 unified workspaces (`Next.js 16`, `React 19`, `TypeScript`, `Express 5`, `PostgreSQL`) | [Live](https://bizearch.in) · [Source](https://github.com/Jishnu-Support/neighborly-marketplace) |
+| **Astrojit Matrimony & Consultations** | Multi-portal Vedic astrology & matrimony platform with 8-language localization, WebRTC video rooms, and compatibility matching (`Next.js`, `TypeScript`, `Python`, `PostgreSQL`) | [Source](https://github.com/Jishnu-Support/astrojit) |
+| **TruthLensAI** | AI & Cloud mini project for automated fake news detection and PDF credibility reporting (`Python`, `Streamlit`, `Gemini/OpenAI`) | [Source](https://github.com/Dharshanreddy003/TruthLensAI) |
+| **Inventory Management** | Cloud-oriented inventory management system with decoupled frontend and Express/MongoDB backend (`React`, `Express`, `MongoDB`) | [Live](https://inventory-management-omega-three.vercel.app) · [Source](https://github.com/Dharshanreddy003/Cloud-Inventory) |
+| **Job Portal System** | Role-based Java application enabling employers to publish listings and candidates to apply (`Java`, `OOP`) | [Source](https://github.com/Dharshanreddy003/Elevate-Labs-Final-Project---Job-Portal-System) |
 
-> Browse the complete categorized index of all 22 repositories in [**PROJECTS.md**](./PROJECTS.md).
+> Browse the complete categorized index of all repositories in [**PROJECTS.md**](./PROJECTS.md).
 
 ---
 
@@ -69,9 +69,10 @@ Software Developer focused on designing **scalable web applications**, **object-
 
 ### Technical Stack
 
-- **Languages:** `Java` · `Python` · `JavaScript` · `HTML5` · `CSS3`
-- **Backend & Data:** `Node.js` · `MongoDB` · `Jupyter Notebook`
-- **DevOps & Tools:** `Git` · `GitHub` · `Jenkins` · `Vercel`
+- **Languages:** `TypeScript` · `JavaScript` · `Java` · `Python` · `SQL` · `HTML5` · `CSS3`
+- **Frontend:** `React` · `Next.js` · `Vite`
+- **Backend & Databases:** `Node.js` · `Express` · `Flask` · `PostgreSQL` · `MongoDB` · `MySQL` · `SQLite`
+- **DevOps & Tools:** `Docker` · `Git` · `GitHub` · `Jenkins` · `Vercel` · `Jupyter`
 
 ---
 
