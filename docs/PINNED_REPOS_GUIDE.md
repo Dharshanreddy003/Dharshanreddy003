@@ -19,7 +19,7 @@ In **GitHub → Settings → Public profile**:
 Your top 3 flagship projects are hosted under `Jishnu-Support`:
 1. `Jishnu-Support/jishnu-infotech-support`
 2. `Jishnu-Support/neighborly-marketplace`
-3. `Jishnu-Support/astrojit`
+3. `Jishnu-Support/Astrojit-matrimony`
 
 If you fork or transfer them to `Dharshanreddy003` (or pin organization repos you contributed to), pin those 3 first, followed by:
 4. `TruthLensAI`

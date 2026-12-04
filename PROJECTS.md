@@ -11,7 +11,7 @@ Categorized index of flagship production platforms and personal engineering repo
 | :--- | :--- | :--- | :--- |
 | **Jishnu Infotech Support Portal** | Multi-tenant enterprise customer service desk, SLA & TAT engine, and consultant workload orchestrator | `React 18` `TypeScript` `Node.js` `PostgreSQL 17` `Docker` | [Repo](https://github.com/Jishnu-Support/jishnu-infotech-support) · [Live](https://jitsupport.jishnuinfotech.com) |
 | **Bizearch.in (Neighborly Marketplace)** | Hyperlocal direct-connect commerce & community network with 5 unified workspaces | `Next.js 16` `React 19` `TypeScript` `Express 5` `PostgreSQL` | [Repo](https://github.com/Jishnu-Support/neighborly-marketplace) · [Live](https://bizearch.in) |
-| **Astrojit Matrimony & Consultations** | Multi-portal Vedic astrology & matrimony platform with 8-language localization and WebRTC consultation rooms | `Next.js` `TypeScript` `Python` `PostgreSQL` | [Repo](https://github.com/Jishnu-Support/astrojit) |
+| **Astrojit Matrimony & Consultations** | Multi-portal Vedic astrology & matrimony platform with 8-language localization and WebRTC consultation rooms | `Next.js` `TypeScript` `Python` `PostgreSQL` | [Repo](https://github.com/Jishnu-Support/Astrojit-matrimony) |
 
 ---
 

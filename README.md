@@ -20,7 +20,7 @@ Multi-tenant customer service desk, SLA & Turnaround Time (TAT) engine, and cons
 Hyperlocal direct-connect commerce and community network unifying 5 workspaces (consumer discovery, peer-to-peer listings, local hiring, ad sponsorship, and field agent operations).
 - **Architecture:** `Next.js 16` + `React 19` + `TypeScript`, `Express 5` backend with security hardening (`helmet`, rate limiting), and `PostgreSQL`.
 
-### 3. [Astrojit — Vedic Astrology, Consultations & Matrimony](https://github.com/Jishnu-Support/astrojit)
+### 3. [Astrojit — Vedic Astrology, Consultations & Matrimony](https://github.com/Jishnu-Support/Astrojit-matrimony)
 Multi-portal platform (Super Admin, Organizations/Astrologers, Clients) with 8-language localization, in-built WebRTC video consultation rooms, and a Vedic matrimony compatibility engine.
 - **Architecture:** `Next.js` + `TypeScript` frontend, `Python` backend services, and `PostgreSQL` schema.
 
