@@ -18,7 +18,7 @@
   <a href="mailto:dharshanrameshreddy@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/Dharshanreddy003/Portfolio_Wesite">
+  <a href="https://dharshanreddy003.github.io/Portfolio_Wesite/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="./PROJECTS.md">

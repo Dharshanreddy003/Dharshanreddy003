@@ -23,7 +23,7 @@ Categorized index of flagship production platforms and personal engineering repo
 | **inventory-management** | Inventory management frontend interface | `HTML` `JavaScript` | [Repo](https://github.com/Dharshanreddy003/inventory-management) · [Live](https://inventory-management-omega-three.vercel.app) |
 | **inventory-management-backend** | Backend API service for inventory management | `Node.js` `JavaScript` | [Repo](https://github.com/Dharshanreddy003/inventory-management-backend) |
 | **GearDrive** | Automobile spare parts and service platform | `React` `Flask` `MySQL` | [Repo](https://github.com/Dharshanreddy003/GearDrive-Automobile-Spare-Parts-Service-Website) |
-| **Portfolio Website** | Personal developer portfolio | `HTML5` `CSS3` `JavaScript` | [Repo](https://github.com/Dharshanreddy003/Portfolio_Wesite) |
+| **Portfolio Website** | Personal developer portfolio | `HTML5` `CSS3` `JavaScript` | [Repo](https://github.com/Dharshanreddy003/Portfolio_Wesite) · [Live](https://dharshanreddy003.github.io/Portfolio_Wesite/) |
 
 ---
 
