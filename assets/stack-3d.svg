@@ -1,57 +1,66 @@
-<svg width="100%" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0B1120"/>
-    </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.1"/>
-    </linearGradient>
-  </defs>
+<svg width="100%" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="170" rx="16" fill="#070B14"/>
+  <text x="600" y="34" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="13" letter-spacing="2">
+    3D ENGINEERING STACK
+  </text>
 
-  <rect width="1200" height="220" rx="16" fill="url(#sBg)"/>
-
-  <!-- Animated Data Flow Lines -->
-  <line x1="250" y1="110" x2="450" y2="110" stroke="url(#beam)" stroke-width="2" stroke-dasharray="6 6">
-    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/>
-  </line>
-  <line x1="750" y1="110" x2="950" y2="110" stroke="url(#beam)" stroke-width="2" stroke-dasharray="6 6">
-    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- Node 1: Frontend 3D Box -->
-  <g transform="translate(40, 32)">
-    <animateTransform attributeName="transform" type="translate" values="40,32; 40,26; 40,32" dur="4s" repeatCount="indefinite"/>
-    <rect x="6" y="8" width="290" height="152" rx="14" fill="#38BDF8" fill-opacity="0.12"/>
-    <rect width="290" height="152" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
-    <text x="22" y="34" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">01 // FRONTEND LAYER</text>
-    <text x="22" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">TypeScript &amp; React</text>
-    <text x="22" y="92" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">Next.js • Vite • HTML5 • CSS3</text>
-    <text x="22" y="124" fill="#38BDF8" font-family="Consolas, monospace" font-size="12">Responsive &amp; Multi-Portal UI</text>
-  </g>
-
-  <!-- Node 2: Backend 3D Box -->
-  <g transform="translate(455, 32)">
-    <animateTransform attributeName="transform" type="translate" values="455,26; 455,32; 455,26" dur="4.4s" repeatCount="indefinite"/>
-    <rect x="6" y="8" width="290" height="152" rx="14" fill="#818CF8" fill-opacity="0.14"/>
-    <rect width="290" height="152" rx="14" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5"/>
-    <text x="22" y="34" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12" font-weight="700">02 // BACKEND &amp; AI</text>
-    <text x="22" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Node.js • Python • Java</text>
-    <text x="22" y="92" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">Express 5 • Flask • Streamlit</text>
-    <text x="22" y="124" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12">REST APIs • WebRTC • LLMs</text>
-  </g>
-
-  <!-- Node 3: Data & DevOps 3D Box -->
-  <g transform="translate(870, 32)">
-    <animateTransform attributeName="transform" type="translate" values="870,32; 870,26; 870,32" dur="4.8s" repeatCount="indefinite"/>
-    <rect x="6" y="8" width="290" height="152" rx="14" fill="#22D3EE" fill-opacity="0.12"/>
-    <rect width="290" height="152" rx="14" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
-    <text x="22" y="34" fill="#67E8F9" font-family="Consolas, monospace" font-size="12" font-weight="700">03 // DATA &amp; DEVOPS</text>
-    <text x="22" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">PostgreSQL &amp; MongoDB</text>
-    <text x="22" y="92" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">MySQL • Docker • Jenkins • Git</text>
-    <text x="22" y="124" fill="#67E8F9" font-family="Consolas, monospace" font-size="12">Containerized CI/CD Pipelines</text>
+  <!-- Row of 8 Floating 3D Tech Blocks -->
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <!-- 1 -->
+    <g transform="translate(55, 62)">
+      <animateTransform attributeName="transform" type="translate" values="55,62; 55,54; 55,62" dur="3.2s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#3178C6" fill-opacity="0.25"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#3178C6" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#60A5FA">TypeScript</text>
+    </g>
+    <!-- 2 -->
+    <g transform="translate(192, 62)">
+      <animateTransform attributeName="transform" type="translate" values="192,54; 192,62; 192,54" dur="3.5s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#61DAFB" fill-opacity="0.2"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#38BDF8">React</text>
+    </g>
+    <!-- 3 -->
+    <g transform="translate(329, 62)">
+      <animateTransform attributeName="transform" type="translate" values="329,62; 329,54; 329,62" dur="3.8s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#94A3B8" fill-opacity="0.2"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#F8FAFC">Next.js</text>
+    </g>
+    <!-- 4 -->
+    <g transform="translate(466, 62)">
+      <animateTransform attributeName="transform" type="translate" values="466,54; 466,62; 466,54" dur="3.4s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#339933" fill-opacity="0.22"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#34D399">Node.js</text>
+    </g>
+    <!-- 5 -->
+    <g transform="translate(603, 62)">
+      <animateTransform attributeName="transform" type="translate" values="603,62; 603,54; 603,62" dur="3.7s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#4169E1" fill-opacity="0.24"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#A5B4FC">PostgreSQL</text>
+    </g>
+    <!-- 6 -->
+    <g transform="translate(740, 62)">
+      <animateTransform attributeName="transform" type="translate" values="740,54; 740,62; 740,54" dur="3.3s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#F59E0B" fill-opacity="0.2"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#FCD34D">Python / AI</text>
+    </g>
+    <!-- 7 -->
+    <g transform="translate(877, 62)">
+      <animateTransform attributeName="transform" type="translate" values="877,62; 877,54; 877,62" dur="3.6s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#EA580C" fill-opacity="0.2"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#FB923C" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#FDBA74">Java OOP</text>
+    </g>
+    <!-- 8 -->
+    <g transform="translate(1014, 62)">
+      <animateTransform attributeName="transform" type="translate" values="1014,54; 1014,62; 1014,54" dur="3.9s" repeatCount="indefinite"/>
+      <rect x="4" y="6" width="122" height="62" rx="12" fill="#2496ED" fill-opacity="0.24"/>
+      <rect width="122" height="62" rx="12" fill="#0F172A" stroke="#22D3EE" stroke-width="1.5"/>
+      <text x="61" y="36" fill="#67E8F9">Docker</text>
+    </g>
   </g>
 </svg>
