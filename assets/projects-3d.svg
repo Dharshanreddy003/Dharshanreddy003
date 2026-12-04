@@ -1,0 +1,87 @@
+<svg width="100%" viewBox="0 0 1200 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0C4A6E" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="card3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="290" rx="16" fill="url(#pBg)"/>
+
+  <!-- Card 1: Jishnu Infotech Support -->
+  <g transform="translate(28, 30)">
+    <animateTransform attributeName="transform" type="translate" values="28,30; 28,22; 28,30" dur="4.2s" repeatCount="indefinite"/>
+    <!-- 3D Depth Shadow Layer -->
+    <rect x="8" y="10" width="360" height="225" rx="16" fill="#0284C7" fill-opacity="0.16"/>
+    <!-- Main Card -->
+    <rect width="360" height="225" rx="16" fill="url(#card1)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="32" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">FLAGSHIP • ENTERPRISE SAAS</text>
+    <text x="22" y="68" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="700">Jishnu Infotech Support</text>
+    <text x="22" y="96" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">Multi-tenant service desk, SLA &amp; TAT</text>
+    <text x="22" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">engine &amp; consultant workload orchestrator.</text>
+    <rect x="22" y="142" width="72" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="58" y="157" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="11">React 18</text>
+    <rect x="102" y="142" width="84" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="144" y="157" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="11">TypeScript</text>
+    <rect x="194" y="142" width="96" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="242" y="157" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="11">PostgreSQL</text>
+    <text x="22" y="198" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">LIVE: jitsupport.jishnuinfotech.com →</text>
+  </g>
+
+  <!-- Card 2: Bizearch.in -->
+  <g transform="translate(420, 30)">
+    <animateTransform attributeName="transform" type="translate" values="420,22; 420,30; 420,22" dur="4.6s" repeatCount="indefinite"/>
+    <rect x="8" y="10" width="360" height="225" rx="16" fill="#10B981" fill-opacity="0.16"/>
+    <rect width="360" height="225" rx="16" fill="url(#card2)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="32" fill="#34D399" font-family="Consolas, monospace" font-size="11" font-weight="700">FLAGSHIP • MARKETPLACE</text>
+    <text x="22" y="68" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="700">Bizearch.in (Neighborly)</text>
+    <text x="22" y="96" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">Hyperlocal direct-connect commerce</text>
+    <text x="22" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">network unifying 5 interactive portals.</text>
+    <rect x="22" y="142" width="84" height="22" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="64" y="157" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="11">Next.js 16</text>
+    <rect x="114" y="142" width="82" height="22" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="155" y="157" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="11">Express 5</text>
+    <rect x="204" y="142" width="96" height="22" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="252" y="157" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="11">PostgreSQL</text>
+    <text x="22" y="198" fill="#34D399" font-family="Consolas, monospace" font-size="12" font-weight="700">LIVE: bizearch.in →</text>
+  </g>
+
+  <!-- Card 3: Astrojit Matrimony -->
+  <g transform="translate(812, 30)">
+    <animateTransform attributeName="transform" type="translate" values="812,30; 812,22; 812,30" dur="4.9s" repeatCount="indefinite"/>
+    <rect x="8" y="10" width="360" height="225" rx="16" fill="#818CF8" fill-opacity="0.18"/>
+    <rect width="360" height="225" rx="16" fill="url(#card3)" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="5" fill="#A5B4FC">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="32" fill="#A5B4FC" font-family="Consolas, monospace" font-size="11" font-weight="700">FLAGSHIP • FULL-STACK</text>
+    <text x="22" y="68" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="700">Astrojit Matrimony</text>
+    <text x="22" y="96" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">Multi-portal astrology &amp; matrimony</text>
+    <text x="22" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">with 8 languages &amp; WebRTC video rooms.</text>
+    <rect x="22" y="142" width="76" height="22" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="60" y="157" text-anchor="middle" fill="#A5B4FC" font-family="Consolas, monospace" font-size="11">Next.js</text>
+    <rect x="106" y="142" width="68" height="22" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="140" y="157" text-anchor="middle" fill="#A5B4FC" font-family="Consolas, monospace" font-size="11">Python</text>
+    <rect x="182" y="142" width="68" height="22" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="216" y="157" text-anchor="middle" fill="#A5B4FC" font-family="Consolas, monospace" font-size="11">WebRTC</text>
+    <text x="22" y="198" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12" font-weight="700">REPO: Jishnu-Support/Astrojit-matrimony →</text>
+  </g>
+</svg>
