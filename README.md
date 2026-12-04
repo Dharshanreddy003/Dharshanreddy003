@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E293B,100:0284C7&height=210&section=header&text=Dharshan%20Reddy&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Software%20Developer%20%7C%20TypeScript%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js%20%E2%80%A2%20PostgreSQL&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Dharshan Reddy" />
+<!-- Custom Animated 3D Hero Banner -->
+<img src="./assets/hero-3d.svg" width="100%" alt="Dharshan Reddy — 3D Software Developer Banner" />
+
+<br/>
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/Dharshanreddy003">
